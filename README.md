@@ -11,7 +11,7 @@ menyediakan riwayat mutasi transaksi dan laporan rekap harian.
 | Nama | Peran | Tanggung Jawab |
 |------|-------|----------------|
 | Muhammad Azfa Fikroniy | Project Manager / QA Lead | Roadmap, test case, quality assurance |
-| F | Frontend Developer | Antarmuka teller & tampilan mutasi |
+| Fjhjhjh | Frontend Developer | Antarmuka teller & tampilan mutasi |
 | [Nama Anggota] | Backend Developer | API transaksi, autentikasi, database |
 | [Nama Anggota] | UI/UX & Support | Desain alur transaksi & tampilan bukti transaksi |
 
