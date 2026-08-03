@@ -12,8 +12,8 @@ menyediakan riwayat mutasi transaksi dan laporan rekap harian.
 |------|-------|----------------|
 | Muhammad Azfa Fikroniy | Project Manager / QA Lead | Roadmap, test case, quality assurance |
 | Fernanda Denia Eka Saputra | Frontend Developer | Antarmuka teller & tampilan mutasi |
-| [Nama Anggota] | Backend Developer | API transaksi, autentikasi, database |
-| [Nama Anggota] | UI/UX & Support | Desain alur transaksi & tampilan bukti transaksi |
+| Esa Nur’udzri Yunan Arifianto | Backend Developer | API transaksi, autentikasi, database |
+| Zaqi Alfiansyah | UI/UX & Support | Desain alur transaksi & tampilan bukti transaksi |
 
 ## Status Versi
 **v0.1.0-alpha**
@@ -26,4 +26,4 @@ menyediakan riwayat mutasi transaksi dan laporan rekap harian.
 - Laporan rekap transaksi harian
 
 ## Tech Stack
-_(isi sesuai kesepakatan tim, misal: HTML/CSS/JS, PHP/Node.js, MySQL, dll.)_
+_(HTML/CSS/JS, PHP/Node.js, MySQL.)_
